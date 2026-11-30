@@ -2,6 +2,7 @@
     "FullName": "Plugin Template",
     "Description": "Simple plugin template",
     "Version": 0.1,
-    "MinApiVersion": 1.19,
-    "Dependencies": []
+    "MinApiVersion": 2.11,
+    "Dependencies": [],
+    "PreventUnloading": false
 }
